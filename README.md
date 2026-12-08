@@ -1,6 +1,6 @@
 # Pengukuran Melalui Stereo Camera
 
-> **hasil uji coba pertama**
+> **Hasil uji coba pertama:**
 > Proyek ini merupakan implementasi awal sistem pengukuran dimensi objek
 > menggunakan stereo vision dengan dua kamera. Nilai pengukuran pada uji
 > coba pertama belum dapat dianggap akurat dan masih memerlukan evaluasi
@@ -172,7 +172,7 @@ menghitung disparity, dan merekonstruksi informasi 3D. Pengguna memilih
 dua titik pada citra kiri yang telah di-rectify untuk memperoleh jarak
 3D antara kedua titik tersebut.
 
-Contoh video yang digunakan: <https://drive.google.com/drive/folders/1kXGoiebkDeXjMNIUBrI3cjBP4b-nowjD?usp=sharing "Video">
+Contoh video yang digunakan: <https://drive.google.com/drive/folders/1kXGoiebkDeXjMNIUBrI3cjBP4b-nowjD?usp=sharing>
 
 Tombol yang tersedia pada implementasi saat ini:
 
