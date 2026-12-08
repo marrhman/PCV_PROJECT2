@@ -1,7 +1,6 @@
 # Pengukuran Melalui Stereo Camera
 
 > **hasil uji coba pertama**
-
 > Proyek ini merupakan implementasi awal sistem pengukuran dimensi objek
 > menggunakan stereo vision dengan dua kamera. Nilai pengukuran pada uji
 > coba pertama belum dapat dianggap akurat dan masih memerlukan evaluasi
@@ -14,10 +13,13 @@ pasangan citra/video stereo. Dengan memanfaatkan perbedaan posisi objek
 pada kedua citra (_disparity_), sistem memperkirakan informasi kedalaman
 dan menghitung jarak antara dua titik yang dipilih pada citra.
 
-Target pengukuran saat ini: - Tinggi seseorang. - Panjang objek. - Lebar
-objek. - Tinggi objek.
+Target pengukuran saat ini: 
+- Tinggi seseorang. 
+- Panjang objek.
+- Lebar objek.
+- Tinggi objek.
 
-Pengembangan menggunakan Python denga library OpenCV dan NumPy.
+Pengembangan menggunakan Python dengan library OpenCV dan NumPy.
 
 ## 2. Struktur Direktori
 
@@ -56,7 +58,8 @@ Nama atau susunan file dapat berubah mengikuti perkembangan implementasi.
 ## 3. Persyaratan
 
 - Python 3
-- Dua webcam serupa
+- Dua kamera/webcam serupa
+- Tripod 2 kamera sejajar
 - Chessboard untuk kalibrasi stereo
 - OpenCV Contrib
 - NumPy
@@ -89,11 +92,11 @@ Jalankan:
 python src/capture_chessboard.py
 ```
 
-Program membuka dua webcam dan menampilkan preview kamera kiri serta
-kanan.
+Program membuka dua webcam dan menampilkan preview kamera kiri serta kanan. 
+Agar program dapat langsung digunakan, perlu dipastikan bahwa kamera kiri berindeks 1 dan kamera kanan berindeks 2.
 
-- Tekan `S` untuk menyimpan pasangan gambar ketika chessboard
-  terdeteksi pada kedua kamera.
+- Program akan mengambil gambar setiap 5 detik.
+- Saat timer habis, gambar akan disimpan dan timer akan diulang.
 - Ubah posisi dan orientasi chessboard di antara pengambilan gambar.
 - Tekan `Q` untuk keluar.
 
@@ -168,6 +171,8 @@ Program membaca video kiri dan kanan, melakukan rectification,
 menghitung disparity, dan merekonstruksi informasi 3D. Pengguna memilih
 dua titik pada citra kiri yang telah di-rectify untuk memperoleh jarak
 3D antara kedua titik tersebut.
+
+Contoh video yang digunakan: <https://drive.google.com/drive/folders/1kXGoiebkDeXjMNIUBrI3cjBP4b-nowjD?usp=sharing "Video">
 
 Tombol yang tersedia pada implementasi saat ini:
 
